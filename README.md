@@ -16,7 +16,7 @@ I used KiCad 10.0 for the PCB design. The silkscreen art was created using https
 <img width="836" height="354" alt="image" src="https://github.com/user-attachments/assets/eeeec4c0-d422-4690-8458-f6fe68b150bf" />
 
 ### CAD
-I used Onshape for the entire CAD. It features a front plate and a back plate. 
+I used Onshape for the entire CAD. It features a front plate and a back plate. See CAD here: [https://cad.onshape.com/documents/e158973f1b18c0966b6da422/w/a4e1d30eecdb99eb6491cd03/e/4a2ce97af8575e7c59aff9fb?renderMode=0&uiState=6a2992d141e15ed04fbdde54](url).
 
 <img width="870" height="420" alt="image" src="https://github.com/user-attachments/assets/93649c6e-b93a-48e2-ac2b-bc0ead4324e1" />
 <img width="802" height="489" alt="image" src="https://github.com/user-attachments/assets/51ac2f4a-61f2-4341-8d24-197e94004c01" />
